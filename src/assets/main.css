@@ -1,0 +1,253 @@
+.search {
+    width: auto;
+    height: 40px;
+}
+
+.width-search {
+    width: 2350px;
+}
+
+#bgheader {
+    background-image: url("../assets/images/Rectangle\ 1.png");
+    background-repeat: repeat-x;
+    height: 610px;
+    margin-top: -15px;
+
+}
+
+#cardshop {
+    width: 250px;
+    top: 60px;
+    margin-left: 55px;
+}
+
+.btn.btn-outline-primary {
+    --bs-btn-font-weight: 400;
+    --bs-btn-color: #009499;
+    --bs-btn-bg: var(--base-color);
+    --bs-btn-border-color: #009499;
+    --bs-btn-border-radius: 0.5rem;
+    --bs-btn-hover-color: var(--bs-white);
+    --bs-btn-hover-bg: var(--base-color);
+    --bs-btn-hover-border-color: var(--base-color);
+    --bs-btn-focus-shadow-rgb: var(--base-color);
+    --bs-btn-active-color: var(--bs-white);
+    --bs-btn-active-bg: var(--base-color);
+    --bs-btn-active-border-color: var(--base-color);
+}
+
+.btn.btn-primary {
+    --bs-btn-font-weight: 400;
+    --bs-btn-color: var(--base-color);
+    --bs-btn-bg: #009499;
+    --bs-btn-border-color: var(--base-color);
+    --bs-btn-border-radius: 0.5rem;
+    --bs-btn-hover-color: var(--bs-white);
+    --bs-btn-hover-bg: #76c7cb;
+    --bs-btn-hover-border-color: var(--base-color);
+    --bs-btn-focus-shadow-rgb: var(--base-color);
+    --bs-btn-active-color: var(--bs-white);
+    --bs-btn-active-bg: var(--base-color);
+    --bs-btn-active-border-color: var(--base-color);
+}
+
+.eyep {
+    right: 490px;
+    top: 416px;
+}
+
+.routes-l {
+    text-decoration: none;
+    color: #009499;
+}
+
+.routes-s {
+    text-decoration: none;
+    color: white;
+}
+
+/* .hw-s {
+    height: 615px;
+    width: 465px;
+} */
+
+.img-detail {
+    width: 100%;
+    height: 575px;
+    padding-right: 2px;
+}
+
+.img-detail1 {
+    width: 212px;
+    height: 300px;
+    margin-right: 188px;
+    padding: 1px;
+}
+
+.img-down {
+    height: 204px;
+    background-position: center;
+}
+
+.routes-p {
+    text-decoration: none;
+    color: black;
+}
+
+.margin-love {
+    margin-top: -10px;
+}
+
+#cardshop {
+    width: 345px;
+    top: 170px;
+    margin-left: 105px;
+}
+
+.user {
+    background-color: gray;
+}
+
+.modal-box {
+    background: #fff;
+    border-radius: 10px;
+    width: 350px;
+    max-width: 90%;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+#cart {
+    width: 345px;
+    top: -20px;
+    margin-left: -40px;
+}
+
+.icon {
+    color: grey;
+}
+
+.cartImage {
+    height: 115px;
+}
+
+.bag {
+    height: 150px;
+    width: 160px;
+}
+
+.bdone {
+    color: #10AF13;
+    background-color: #EFFFF0;
+    height: 30px;
+    border-radius: 25px;
+    width: 65px;
+    border-color: #EFFFF0;
+    text-align: center;
+
+}
+
+.badge-notif {
+    position: absolute;
+    top: -5px;
+    right: 0px;
+    background: red;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 50%;
+    padding: 2px 6px;
+    line-height: 1;
+}
+
+.back-notif {
+    position: absolute;
+    top: 40px;
+    right: 420px;
+    background: #EBFEFF;
+    color: #009499;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 50%;
+    padding: 2px 6px;
+    line-height: 1;
+    height: 60px;
+    width: 60px;
+}
+
+.icon-user {
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.profile-notif {
+    position: absolute;
+    top: 3px;
+    right: -35px;
+    background: #EBFEFF;
+    color: #009499;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 50%;
+    padding: 2px 6px;
+    line-height: 1;
+    height: 40px;
+    width: 43px;
+}
+
+.del-notif {
+    position: absolute;
+    top: 11px;
+    background: #EBFEFF;
+    color: #009499;
+    font-size: 12px;
+    border-radius: 50%;
+    padding: 2px 6px;
+    height: 40px;
+    width: 43px;
+}
+
+.m-adress {
+    margin-top: 7px;
+    margin-left: 5px;
+}
+
+.m-del {
+    margin-top: -1px;
+    margin-left: -4px;
+}
+
+.en-nav {
+    margin-left: 135px;
+    margin-top: -40px;
+}
+.nav-p {
+    margin-left: 65px;
+    margin-bottom: 1px;
+}
+
+.vertical {
+    border: none;
+    border-left: 1px solid black;
+    height: 35px;
+    margin: 0 10px;
+    margin-left: 180px;
+    
+}
+.vertical_h {
+    border: none;
+    border-left: 1px solid black;
+    height: 45px;
+    margin: 0 10px;
+    margin-left: 180px;
+    
+}
+.searchh {
+    height: 30px;
+    margin-top: 10px;
+    background-color: rgb(255, 255, 255);
+    padding-left: 3px;
+    margin-left: 40px;
+    margin-bottom: -2px;
+
+}
